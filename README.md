@@ -36,3 +36,11 @@ it was `<!--{-->` … `<!--}-->`). Vue's Vapor runtime claims that range when it
 the virtual-DOM fragment `<!--[-->` … `<!--]-->`, so the runtime does not find the range.
 
 Up to Vue 3.6.0-rc.14, Vue wrote no Vapor range, and vize's output matched.
+
+## Fix
+
+- Issue: https://github.com/Hebilicious/vize/issues/19
+- Pull request: https://github.com/Hebilicious/vize/pull/20
+
+With `vize` built from the pull request's branch, the command prints `<!--[$--><p>first</p><p>second</p><!--]-->`
+for vize too, both hydrations report no mismatch, and it exits with code 0.
