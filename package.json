@@ -1,0 +1,13 @@
+{
+  "name": "vize-vapor-ssr-fragment-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "jsdom": "31.0.1",
+    "vize": "0.826.0",
+    "vue": "3.6.0-rc.17"
+  }
+}
